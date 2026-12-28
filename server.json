@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Ada-The-AI-Secretary-For-Phones/contentos",
+  "title": "ContentOS for LinkedIn and X",
+  "description": "Plan LinkedIn and X content, review performance, and save drafts in ContentOS.",
+  "version": "1.0.0",
+  "websiteUrl": "https://trycos.ai/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trycos.ai/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://trycos.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
