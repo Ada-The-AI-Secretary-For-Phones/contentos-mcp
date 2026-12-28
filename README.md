@@ -1,6 +1,8 @@
 <img src="./icon.png" alt="ContentOS" width="72">
 
 # ContentOS MCP for LinkedIn and X
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ada-the-ai-secretary-for-phones-contentos-mcp-a8d740a7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ada-the-ai-secretary-for-phones-contentos-mcp-a8d740a7)
+
 
 See which posts worked, plan next week and save a draft from your AI assistant.
 
