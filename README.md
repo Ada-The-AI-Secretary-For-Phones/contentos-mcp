@@ -6,6 +6,20 @@ See which posts worked, plan next week and save a draft from your AI assistant.
 
 [Connect ContentOS](https://trycos.ai/docs/mcp?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch) · [Tool reference](https://trycos.ai/docs/mcp/tools) · [Get help](https://trycos.ai/help)
 
+## Help test the connector
+
+Pick your assistant, connect a workspace, then try the read-only prompt below. [Tell us how it went](https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp/issues/new?template=tester-feedback.md).
+
+| Assistant | Setup guide |
+| --- | --- |
+| Claude | [Connect Claude](https://trycos.ai/docs/mcp/claude?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=claude) |
+| ChatGPT | [Connect ChatGPT](https://trycos.ai/docs/mcp/chatgpt?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=chatgpt) |
+| Codex | [Connect Codex](https://trycos.ai/docs/mcp/codex?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=codex) |
+| Grok | [Connect Grok](https://trycos.ai/docs/mcp/grok?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=grok) |
+| Claude Code | [Connect Claude Code](https://trycos.ai/docs/mcp/claude-code?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=claude-code) |
+| Cursor | [Connect Cursor](https://trycos.ai/docs/mcp/cursor?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=cursor) |
+| VS Code | [Connect VS Code](https://trycos.ai/docs/mcp/vscode?utm_source=github&utm_medium=referral&utm_campaign=mcp_launch&utm_content=vscode) |
+
 ## Try it in two minutes
 
 1. Sign in to [ContentOS](https://trycos.ai/) and choose your workspace.
@@ -13,7 +27,7 @@ See which posts worked, plan next week and save a draft from your AI assistant.
 
    `https://trycos.ai/api/mcp`
 
-3. Choose OAuth and approve the permissions you want to grant. Follow the setup guide for [Claude](https://trycos.ai/docs/mcp/claude), [ChatGPT](https://trycos.ai/docs/mcp/chatgpt), [Codex](https://trycos.ai/docs/mcp/codex), [Claude Code](https://trycos.ai/docs/mcp/claude-code) or [Grok](https://trycos.ai/docs/mcp/grok).
+3. Use OAuth if supported. Follow your assistant’s guide above for the correct sign-in method.
 
 Start with a read-only question:
 
@@ -38,3 +52,5 @@ Tools depend on your plan, workspace role and enabled features. Publishing requi
 [Report an installation issue](https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp/issues/new) with your client and the step that failed. Remove credentials, private posts and personal details. For account-specific questions, use [private support](https://trycos.ai/help).
 
 [Privacy](https://trycos.ai/privacy) · [Terms](https://trycos.ai/terms)
+
+© 2026 Chrysa, Inc. All rights reserved. The ContentOS application and hosted server source are private.
