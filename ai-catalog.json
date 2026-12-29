@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.9",
+  "entries": [
+    {
+      "identifier": "urn:air:trycos.ai:mcp:contentos",
+      "type": "application/mcp-server-card+json",
+      "url": "https://cdn.jsdelivr.net/gh/Ada-The-AI-Secretary-For-Phones/contentos-mcp@main/server-card.json"
+    }
+  ]
+}
